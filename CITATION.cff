@@ -4,7 +4,7 @@ cff-version: 1.2.0
 message: "If you use Circuitiary in teaching or research material, please cite it as below. It is a parameterised teaching model, not a measurement or a brain emulation."
 type: software
 title: "Circuitiary"
-version: 0.1.0
+version: 0.2.0
 authors:
   - given-names: "Mehmet"
     family-names: "Bozkurt"

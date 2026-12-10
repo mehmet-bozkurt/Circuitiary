@@ -105,7 +105,7 @@ npm run dev        # open the address Vite prints (default http://127.0.0.1:5173
 
 **Real-data mode (optional).** A second mode uses a 30-neuron subgraph of the *C. elegans* connectome built from Cook et al. 2019 (via WormWiring). The data files are not in this repository because their redistribution licence has not been verified; you download and import them yourself with `scripts/import_cook2019.py`. Without them the app explains this and the eight-cell mode keeps working. The online demo has no real-data mode.
 
-**Status.** Version 0.1.0. Type check, unit tests, production build and Python importer tests run in CI; the browser tests run locally with the system Chrome. Test counts are in the section “Güncel doğrulama durumu” (Turkish).
+**Status.** Version 0.2.0. Type check, unit tests, production build and Python importer tests run in CI; the browser tests run locally with the system Chrome. Test counts are in the section “Güncel doğrulama durumu” (Turkish).
 
 **Licence and contributing.** Code: MIT ([LICENSE](LICENSE)); no data is included. Cite via [CITATION.cff](CITATION.cff). Contributions and security reports: [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md), each with an English summary.
 
